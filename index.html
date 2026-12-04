@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Рукопашный бой русов — школа боевых искусств, основанных на методике расслабления</title>
+<meta name="description" content="Рукопашный бой русов: обучение боевой системе на основе методики расслабления. Москва, Сущевский вал, 56, стр. 1. Первое занятие — знакомство с системой.">
+<style>
+  :root{
+    --bg:#1c1a17; --panel:#26221d; --text:#efe6d6; --muted:#b9ac97;
+    --accent:#c23b2e; --brass:#c9a35c; --line:#3a342c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-weight:700;line-height:1.25}
+  h2{font-size:clamp(26px,4vw,34px);margin-bottom:24px}
+  h2 span{color:var(--brass)}
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  .lead{color:var(--muted);font-size:18px;max-width:640px}
+
+  /* Шапка */
+  header{position:sticky;top:0;background:rgba(28,26,23,.96);border-bottom:1px solid var(--line);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+  .logo{font-size:19px;font-weight:700;letter-spacing:.5px}
+  .logo b{color:var(--brass)}
+  .nav .tel{color:var(--text);text-decoration:none;font-size:17px;white-space:nowrap}
+  .btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 26px;border-radius:6px;text-decoration:none;font-size:16px;font-weight:700;border:none;cursor:pointer}
+  .btn:hover{background:#a92f24}
+  .btn-outline{background:transparent;border:1px solid var(--brass);color:var(--brass)}
+  .btn-outline:hover{background:rgba(201,163,92,.12)}
+
+  /* Первый экран */
+  .hero{padding:88px 0 72px;border-bottom:1px solid var(--line);
+    background:linear-gradient(rgba(28,26,23,.82),rgba(28,26,23,.94)),
+    url('https://via.placeholder.com/1400x700?text=%D0%A4%D0%9E%D0%A2%D0%9E+%D0%97%D0%90%D0%9B%D0%90') center/cover}
+  .hero h1{font-size:clamp(32px,5.5vw,52px);margin-bottom:16px}
+  .hero .tag{color:var(--brass);font-size:20px;font-style:italic;margin-bottom:28px}
+  .hero p{max-width:560px;color:var(--muted);font-size:18px;margin-bottom:32px}
+  .hero .btn{margin-right:14px;margin-bottom:10px}
+
+  /* Карточки */
+  .grid{display:grid;gap:20px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px}
+  .card h3{color:var(--brass);margin-bottom:10px;font-size:19px}
+  .card p{color:var(--muted);font-size:15px}
+
+  ul.list{list-style:none}
+  ul.list li{padding:9px 0 9px 30px;position:relative;color:var(--muted)}
+  ul.list li::before{content:'✦';position:absolute;left:0;color:var(--brass)}
+
+  /* Цены */
+  table{width:100%;border-collapse:collapse}
+  th,td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:16px}
+  th{color:var(--brass);font-weight:700}
+  td b{color:var(--text)}
+  td small{display:block;color:var(--muted);font-size:13px}
+
+  /* Цитата */
+  blockquote{border-left:3px solid var(--brass);padding:8px 0 8px 22px;color:var(--muted);font-style:italic;font-size:18px;max-width:720px}
+  blockquote footer{color:var(--brass);font-style:normal;font-size:14px;margin-top:8px}
+
+  /* Форма */
+  form{max-width:480px}
+  label{display:block;margin:16px 0 6px;font-size:14px;color:var(--muted)}
+  input,select{width:100%;padding:13px 14px;background:#151310;border:1px solid var(--line);border-radius:6px;color:var(--text);font-size:16px;font-family:inherit}
+  input:focus,select:focus{outline:none;border-color:var(--brass)}
+  form .btn{margin-top:22px;width:100%}
+
+  /* Подвал */
+  footer.site{padding:44px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  footer.site a{color:var(--brass);text-decoration:none}
+  .footer-grid{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
+
+  @media(max-width:640px){
+    section{padding:44px 0}
+    .nav .tel{font-size:15px}
+    .hero{padding:60px 0 52px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ====== ШАПКА ====== -->
+<header>
+  <div class="wrap nav">
+    <div class="logo"><b>РБР</b> · Рукопашный бой русов</div>
+    <a class="tel" href="tel:+79263255148">+7 926 325-51-48</a>
+    <a class="btn" href="#zapis">Записаться</a>
+  </div>
+</header>
+
+<!-- ====== 1. ПЕРВЫЙ ЭКРАН ====== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Школа боевых искусств, основанных на методике расслабления</div>
+    <h1>Рукопашный бой русов</h1>
+    <p>Боевая система, в которой сила рождается из расслабления, а не из напряжения. Учим работать не грубой мощью, а знанием механики тела — доступно в любом возрасте и без спортивной подготовки.</p>
+    <a class="btn" href="#zapis">Записаться на первое занятие</a>
+    <a class="btn btn-outline" href="#stilya">Что такое методика расслабления</a>
+  </div>
+</section>
+
+<!-- ====== 2. О СИСТЕМЕ ====== -->
+<section id="stilya">
+  <div class="wrap">
+    <h2>Почему <span>расслабление</span> — это оружие</h2>
+    <blockquote>
+      «Противник всегда сильнее тебя. Поэтому побеждает не тот, кто сильнее, а тот, кто понимает, как устроено движение».
+      <footer>— принцип школы рукопашного боя русов</footer>
+    </blockquote>
+    <p class="lead" style="margin-top:24px">В основе обучения — методика расслабления: умение в момент контакта с противником освобождаться от лишнего напряжения и превращать его силу в собственное преимущество.</p>
+    <div class="grid g3" style="margin-top:32px">
+      <div class="card">
+        <h3>Механика, а не сила</h3>
+        <p>Каждый приём объясним законами биомеханики: рычаги, равновесие, направление усилия. Никакой мистики — только физика тела.</p>
+      </div>
+      <div class="card">
+        <h3>Экономия движений</h3>
+        <p>Не тратим энергию на блоки и обмен ударами. Уводим атаку, работаем по структуре противника — минимальным движением.</p>
+      </div>
+      <div class="card">
+        <h3>Бережно к телу</h3>
+        <p>Работа без надрыва суставов и ударных перегрузок. Система подходит тем, кому спортивные единоборства по здоровью уже не советуют.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 3. ДЛЯ КОГО ====== -->
+<section>
+  <div class="wrap">
+    <h2>Для кого <span>занятия</span></h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Взрослые новички</h3>
+        <p>Никогда не занимались? Это лучший вход в боевую систему: не требуем физической формы, ставим базу с нуля и без жёсткого контакта на старте.</p>
+      </div>
+      <div class="card">
+        <h3>Здоровье и тело после 40</h3>
+        <p>Расслабление, осанка, работа суставов и безопасные падения возвращают телу подвижность, а не забирают её.</p>
+      </div>
+      <div class="card">
+        <h3>Самозащита</h3>
+        <p>Учим действовать против более сильного и в стеснённых условиях: на улице нет весовых категорий и рефери.</p>
+      </div>
+      <div class="card">
+        <h3>Практикующие из других школ</h3>
+        <p>Тем, кто знает ударную технику, система даст недостающее: чувствительность, работу по расслаблению и понимание механики контакта.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 4. КАК ПРОХОДИТ ЗАНЯТИЕ ====== -->
+<section>
+  <div class="wrap">
+    <h2>Как проходит <span>занятие</span></h2>
+    <div class="grid g2">
+      <div>
+        <ul class="list">
+          <li><b>Настрой и разминка.</b> Приводим тело и внимание в рабочее состояние, снимаем дневное напряжение.</li>
+          <li><b>Основы методики.</b> Упражнения на расслабление, правильную структуру тела и равновесие.</li>
+          <li><b>Разбор приёмов.</b> Работаем в парах на медленной скорости: каждый элемент объясняется и проверяется.</li>
+          <li><b>Работа по механике.</b> Отработка движения до автоматизма — сначала медленно, затем с увеличением темпа.</li>
+          <li><b>Заминка.</b> Спокойное завершение, растяжка, ответы на вопросы.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Первое занятие</h3>
+        <p>Знакомство с системой: посмотрите, как мы работаем, попробуйте базовые упражнения под контролем наставника и решите, подходит ли вам направление. Ничего специального брать с собой не нужно — достаточно спортивной одежды.</p>
+        <p style="margin-top:12px"><b style="color:var(--brass)">Жёсткий контакт и броски на первом занятии — нет.</b> Мы начинаем с понимания механики, а не с проверки на прочность.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 5. НАСТАВНИК ШКОЛЫ ====== -->
+<section>
+  <div class="wrap">
+    <h2>Наставник <span>школы</span></h2>
+    <!-- ЗАМЕНИТЬ: вставить имя тренера и реальные регалии — кого обучал, чья линия передачи системы -->
+    <div class="grid g2">
+      <div>
+        <ul class="list">
+          <li>Преподавание боевой системы на основе методики расслабления — [лет/годов] практики.</li>
+          <li>Линия передачи школы: [у кого обучался, чья аттестация — указать точно].</li>
+          <li>Ученики: [сколько человек прошло обучение, есть ли продолжившие самостоятельное преподавание].</li>
+        </ul>
+        <p class="lead" style="margin-top:20px">В нашей школе ценят не титулы, а понимание системы: каждый принцип на занятии объясняется и проверяется руками.</p>
+      </div>
+      <!-- ЗАМЕНИТЬ: фото наставника в зале — <img src="..." alt="Наставник школы" style="width:100%;border-radius:10px"> -->
+      <div class="card" style="display:flex;align-items:center;justify-content:center;min-height:220px">
+        <p style="text-align:center;color:var(--muted)">[ Фото наставника — заменить этот блок ]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 6. ОТЗЫВЫ ====== -->
+<section>
+  <div class="wrap">
+    <h2>Отзывы <span>занимающихся</span></h2>
+    <div class="grid g3">
+      <!-- ЗАМЕНИТЬ: реальные отзывы с разрешения учеников; до их появления блок можно убрать -->
+      <div class="card">
+        <p>«Пришёл после 45 с больной спиной. Оказалось, расслабляться — это отдельное умение. Через полгода спина не напоминает о себе, а приёмы работают».</p>
+        <p style="margin-top:10px;color:var(--brass)">— [Имя], [возраст]</p>
+      </div>
+      <div class="card">
+        <p>«Занимался боксом, думал, всё знаю. Здесь пришлось учиться заново — чувствовать противника, а не давить. Это другая философия боя».</p>
+        <p style="margin-top:10px;color:var(--brass)">— [Имя], [возраст]</p>
+      </div>
+      <div class="card">
+        <p>«Брал жену на самозащиту. Остались оба: объясняют спокойно, без муштры, и всё можно проверить в паре».</p>
+        <p style="margin-top:10px;color:var(--brass)">— [Имя], [возраст]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 7. ГАЛЕРЕЯ ====== -->
+<section>
+  <div class="wrap">
+    <h2>Занятия <span>в зале</span></h2>
+    <p class="lead" style="margin-bottom:24px"><!-- ЗАМЕНИТЬ: 4–6 живых фото с тренировок, вставить img-теги по образцу в комментарии ниже -->
+      <!-- <img src="foto1.jpg" alt="Тренировка" style="width:100%;border-radius:10px;margin-bottom:16px"> -->
+      [ Здесь разместить фотографии занятий ]
+    </p>
+  </div>
+</section>
+
+<!-- ====== 8. ЦЕНЫ ====== -->
+<section>
+  <div class="wrap">
+    <h2>Стоимость <span>занятий</span></h2>
+    <!-- ЗАМЕНИТЬ: реальные цены -->
+    <table>
+      <tr><th>Формат</th><th>Что входит</th><th>Цена</th></tr>
+      <tr>
+        <td><b>Первое занятие</b></td>
+        <td>Знакомство с системой, базовые упражнения<small>запись по телефону</small></td>
+        <td><b>[цена / бесплатно]</b></td>
+      </tr>
+      <tr>
+        <td><b>Групповое занятие</b></td>
+        <td>Тренировка в группе под контролем наставника<small>абонемент на месяц — [цена]</small></td>
+        <td><b>[цена]</b></td>
+      </tr>
+      <tr>
+        <td><b>Персональное занятие</b></td>
+        <td>Индивидуальная работа, разбор вашей техники<small>по договорённости</small></td>
+        <td><b>[цена]</b></td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<!-- ====== 9. РАСПИСАНИЕ И МЕСТО ====== -->
+<section>
+  <div class="wrap">
+    <h2>Расписание и <span>адрес</span></h2>
+    <div class="grid g2">
+      <div>
+        <ul class="list">
+          <li><b>Адрес:</b> Москва, ул. Сущевский вал, дом 56, стр. 1, зал 2.</li>
+          <li><b>Расписание:</b> [дни и часы занятий — указать].</li>
+          <li><b>Телефон для записи:</b> <a href="tel:+79263255148" style="color:var(--brass)">+7 926 325-51-48</a> (звонок или сообщение).</li>
+        </ul>
+        <!-- Карта: iframe Яндекс Карт по адресу зала -->
+        <iframe src="https://yandex.ru/map-widget/v1/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A1%D1%83%D1%89%D1%91%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D0%B0%D0%BB%2C%2056%20%D1%81%D1%82%D1%80. 1&z=16" width="100%" height="260" frameborder="0" style="border:0;border-radius:10px;margin-top:20px" title="Схема проезда"></iframe>
+      </div>
+      <div class="card">
+        <h3>Как добраться</h3>
+        <p>Зал находится в [указать ориентир: от метро, вход со двора и т. п.]. Приходите за 10–15 минут до начала — успеем встретить и подготовиться без спешки.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 10. FAQ ====== -->
+<section>
+  <div class="wrap">
+    <h2>Частые <span>вопросы</span></h2>
+    <div class="grid g2">
+      <div class="card"><h3>Это спорт или самозащита?</h3><p>Система создавалась как боевая, не спортивная: уличная работа не ограничена правилами. Соревнования не являются целью школы, но техника проверяется в парной работе.</p></div>
+      <div class="card"><h3>Чем методика расслабления отличается от мистики?</h3><p>Ничем сверхъестественным. Расслабление — это управляемое физическое состояние: без лишнего напряжения движение быстрее, а чужая сила используется через механику. Каждый принцип можно проверить руками на занятии.</p></div>
+      <div class="card"><h3>Мне за 40 / нет подготовки — потяну?</h3><p>Да. Система изначально построена для противостояния более сильному, поэтому нагрузка дозируется, а суставы не перегружаются. Многие приходят именно после 40.</p></div>
+      <div class="card"><h3>Будут ли жёсткие спарринги?</h3><p>На базовом этапе — нет. Работаем на скорости, безопасной для партнёра, и постепенно усложняем задачи по готовности.</p></div>
+      <div class="card"><h3>Что взять с собой?</h3><p>Спортивную одежду и сменную обувь. Спецэкипировка на старте не нужна — расскажем на месте, что понадобится позже.</p></div>
+      <div class="card"><h3>Можно ли прийти посмотреть?</h3><p>Да, предупредите по телефону и приходите: первое занятие — как раз знакомство с системой, смотреть и попробовать можно сразу.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== 11. ЗАПИСЬ ====== -->
+<section id="zapis">
+  <div class="wrap">
+    <h2>Записаться на <span>первое занятие</span></h2>
+    <p class="lead" style="margin-bottom:8px">Оставьте контакты — перезвоним и ответим на вопросы. Или позвоните напрямую:</p>
+    <p style="font-size:24px;margin-bottom:24px"><a href="tel:+79263255148" style="color:var(--brass);text-decoration:none">+7 926 325-51-48</a></p>
+    <!-- ВАЖНО: зарегистрироваться на formspree.io и заменить ВАШ_ID на свой -->
+    <form action="https://formspree.io/f/ВАШ_ID" method="POST">
+      <label for="name">Имя</label>
+      <input type="text" id="name" name="name" required placeholder="Как к вам обращаться">
+      <label for="phone">Телефон</label>
+      <input type="tel" id="phone" name="phone" required placeholder="+7 ___ ___-__-__">
+      <label for="who">Кто будет заниматься</label>
+      <select id="who" name="who">
+        <option>Я сам(а)</option>
+        <option>Ребёнок</option>
+        <option>Мы вдвоём / с другом</option>
+      </select>
+      <button class="btn" type="submit">Записаться на занятие</button>
+    </form>
+  </div>
+</section>
+
+<!-- ====== ПОДВАЛ ====== -->
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="logo" style="margin-bottom:8px"><b>РБР</b> · Рукопашный бой русов</div>
+      Школа боевых искусств, основанных на методике расслабления.<br>
+      Москва, Сущевский вал, дом 56, стр. 1, зал 2.
+    </div>
+    <div>
+      <a href="tel:+79263255148">+7 926 325-51-48</a><br>
+      <!-- ЗАМЕНИТЬ: добавить ссылку на группу ВК или Telegram, если есть -->
+      [ ссылка на сообщество школы ]
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
